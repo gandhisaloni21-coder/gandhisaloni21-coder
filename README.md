@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Saloni! 👋
 
-<!--
-**gandhisaloni21-coder/gandhisaloni21-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🤖 Aspiring AI Engineer | Diploma Student
 
-Here are some ideas to get you started:
+I'm learning Python, Machine Learning and Artificial Intelligence.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💻 Skills I'm Learning
+- Python
+- Pandas and NumPy
+- Matplotlib
+- Scikit-learn
+- Machine Learning
+
+### 🚀 My Projects
+- [House Price Prediction ML](https://github.com/gandhisaloni21-coder/House-Price-Prediction-ML)
+
+### 🎯 My Goal
+To become a skilled AI Engineer by learning, practicing and building real-world projects.
+
